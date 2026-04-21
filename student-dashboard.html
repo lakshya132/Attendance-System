@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h2>Student Dashboard</h2>
+    <button onclick="logout()" class="secondary-btn">Logout</button>
+  </nav>
+
+  <main class="dashboard-container">
+    <section class="welcome-card">
+      <h3 id="studentName">Welcome</h3>
+      <p id="studentInfo"></p>
+      <div id="alertBox"></div>
+    </section>
+
+    <section class="card-grid">
+      <div class="info-card">
+        <h4>Total Classes</h4>
+        <p id="totalClasses">0</p>
+      </div>
+      <div class="info-card">
+        <h4>Attended Classes</h4>
+        <p id="attendedClasses">0</p>
+      </div>
+      <div class="info-card">
+        <h4>Attendance %</h4>
+        <p id="attendancePercentage">0%</p>
+      </div>
+    </section>
+
+    <section class="table-card">
+      <div class="section-header">
+        <h3>Attendance Records</h3>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Subject</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="attendanceTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/student.js"></script>
+</body>
+</html>
